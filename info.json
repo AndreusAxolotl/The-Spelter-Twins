@@ -7,8 +7,8 @@
   "description": "The worlds of zinc and lead come together.",
   "factorio_version": "2.1",
   "dependencies": [
-    "Muria >= 1.11.0",
-    "Paracelsin >= 1.13.0"
+    "Muria >= 1.11.7",
+    "Paracelsin >= 1.13.3"
 ],
 "space_travel_required": true,
 "spoiling_required": true,
